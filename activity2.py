@@ -1,0 +1,10 @@
+height=float(input("Enter your height in cm: "))
+weight=float(input("Enter your weight in kg: "))
+BMI = weight/height**2
+print ("your BMI is:", BMI)
+if BMI <= 18.5:  print ("you are underweight")
+elif BMI <= 24.5: print("you're healthy")
+elif BMI <= 29.9: print("you're overweight")
+elif BMI <= 34.9: print("you're severely overweight")
+elif BMI <= 39.9: print("you're obese")
+else: print("you're severely obese")
